@@ -13,7 +13,7 @@ api.interceptors.request.use(
         // console.log(config);
         return config
     }, 
-    (error)=>{}
+    (_error)=>{}
 )
 
 async function getRefreshToken(refreshToken: string) {

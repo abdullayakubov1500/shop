@@ -76,3 +76,5 @@ function find<T>(params: T): T[] {
 find('html')
 find(true)
 find<string>('15')
+
+export { val, val2, val3, val4, val5, val6, val7, arr, arr2, arr3, tuple, text, vasya, apple };

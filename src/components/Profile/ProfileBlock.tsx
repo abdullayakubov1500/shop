@@ -31,7 +31,7 @@ const ProfileBlock = () => {
         formState: { errors, isValid },
     } = useForm<IProfile>({ mode: 'onChange' })
 
-    const onSubmit: SubmitHandler<IProfile> = async (data) => {
+    const onSubmit: SubmitHandler<IProfile> = async (_data) => {
         try {
             setErrorInfo('')
             // await registerMutation.mutateAsync(data)
